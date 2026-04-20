@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter run:*)",
+      "Bash(npm --version)",
+      "Bash(flutter build:*)"
+    ]
+  }
+}
